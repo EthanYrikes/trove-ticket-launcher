@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.pyc
+*.log
+accounts.ini
+accounts.json
+config.ini
+Trove.cfg
+*.bak
